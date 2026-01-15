@@ -1,0 +1,6 @@
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    uses: TimB44/workflows/.github/workflows/mirror.yml@main
